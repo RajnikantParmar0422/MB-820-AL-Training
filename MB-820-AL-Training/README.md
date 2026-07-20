@@ -79,13 +79,6 @@ Or use **Code → Download ZIP** on the GitHub page if you do not use Git.
 
 ---
 
-## Support During the Training
-
-If you run into technical issues (VS Code, sandbox access, publishing errors), contact:
-
-- **Rajnikant Parmar** — rajnikant@atisunya.co
-- **CC:** umesh@atisunya.co, atul@atisunya.co
-
 Include a screenshot of the error and the lab number you are working on.
 
 ---
