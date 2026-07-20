@@ -1,0 +1,30 @@
+{
+    "id": "6f2c8a1e-3b7d-4e5f-9a6c-1d2e3f4a5b6c",
+    "name": "MB-820 AL Training",
+    "publisher": "AtiSunya",
+    "version": "1.0.0.0",
+    "brief": "Hands-on lab solution for MB-820 AL development training.",
+    "description": "Training Course Management extension built during the MB-820 basic AL development labs: Course table and pages, Customer extensions, Course Management codeunit, Course Level enum and Course Summary report.",
+    "privacyStatement": "https://atisunya.co",
+    "EULA": "https://atisunya.co",
+    "help": "https://atisunya.co",
+    "url": "https://atisunya.co",
+    "logo": "",
+    "dependencies": [],
+    "screenshots": [],
+    "platform": "26.0.0.0",
+    "application": "26.0.0.0",
+    "idRanges": [
+        {
+            "from": 50100,
+            "to": 50149
+        }
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": true,
+        "allowDownloadingSource": true,
+        "includeSourceInSymbolFile": true
+    },
+    "runtime": "15.0",
+    "target": "Cloud"
+}
